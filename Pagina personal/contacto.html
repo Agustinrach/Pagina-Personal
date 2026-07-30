@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Contacto</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/*=========================
+        NAV
+=========================*/
+
+nav{
+    background:#354;
+    padding:15px;
+}
+
+nav ul{
+    display:flex;
+    justify-content:space-evenly;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:12px;
+    font-size:30px;
+}
+
+nav a:hover{
+    background:#555;
+    border-radius:5px;
+}
+
+/*=========================
+        BODY
+=========================*/
+
+body{
+    background:#b4edc3;
+}
+
+/*=========================
+      CONTENEDOR
+=========================*/
+
+.contenedor{
+    width:90%;
+    margin:40px auto;
+    display:flex;
+    gap:40px;
+}
+
+.izquierda,
+.derecha{
+    width:50%;
+    background:white;
+    border-radius:15px;
+    padding:35px;
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+}
+
+/*=========================
+      IZQUIERDA
+=========================*/
+
+.izquierda h1{
+    color:#354;
+    margin-bottom:20px;
+}
+
+.izquierda p{
+    font-size:20px;
+    line-height:30px;
+    margin-bottom:30px;
+}
+
+.boton{
+    display:block;
+    text-align:center;
+    color:white;
+    text-decoration:none;
+    padding:18px;
+    border-radius:10px;
+    margin-bottom:20px;
+    font-size:22px;
+    transition:.3s;
+}
+
+.whatsapp{
+    background:#25D366;
+}
+
+.whatsapp:hover{
+    background:#1ebc59;
+}
+
+.instagram{
+    background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af,#515bd4);
+}
+
+.instagram:hover{
+    transform:scale(1.03);
+}
+
+/*=========================
+      FORMULARIO
+=========================*/
+
+.derecha h1{
+    color:#354;
+    margin-bottom:30px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+label{
+    margin-bottom:8px;
+    font-size:20px;
+    font-weight:bold;
+}
+
+input,
+textarea{
+    padding:15px;
+    margin-bottom:20px;
+    border:1px solid #aaa;
+    border-radius:8px;
+    font-size:18px;
+}
+
+textarea{
+    resize:vertical;
+    min-height:180px;
+}
+
+button{
+    padding:18px;
+    background:#354;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:22px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#466;
+}
+
+/*=========================
+      RESPONSIVE
+=========================*/
+
+@media(max-width:900px){
+
+.contenedor{
+    flex-direction:column;
+}
+
+.izquierda,
+.derecha{
+    width:100%;
+}
+
+nav a{
+    font-size:22px;
+}
+
+}
+
+</style>
+
+<link rel="icon"  href="favicon.png">
+</head>
+
+<body>
+
+<nav>
+
+<ul>
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="sobremi.html">Sobre mí</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+    <li><a href="">Donaciones</a></li>
+</ul>
+
+</nav>
+
+
+<div class="contenedor">
+
+    <div class="izquierda">
+
+        <h1>¡Hablemos!</h1>
+
+        <p>
+            Si tenés alguna consulta o querés comunicarte conmigo,
+            podés escribirme directamente por WhatsApp o seguirme
+            en Instagram.
+        </p>
+
+        <a class="boton whatsapp"
+           href="https://wa.me/5493620000000"
+           target="_blank">
+
+            📱 Escribime por WhatsApp
+
+        </a>
+
+        <a class="boton instagram"
+           href="https://instagram.com/tuusuario"
+           target="_blank">
+
+            📷 Seguime en Instagram
+
+        </a>
+
+    </div>
+
+    <div class="derecha">
+
+        <h1>Contacto</h1>
+
+        <form>
+
+            <label>Nombre</label>
+            <input
+                type="text"
+                placeholder="Ingresá tu nombre">
+
+            <label>Número de teléfono</label>
+            <input
+                type="tel"
+                placeholder="Ej: 3624123456">
+
+            <label>Comentario</label>
+
+            <textarea
+                placeholder="Escribí tu consulta..."></textarea>
+
+            <button type="submit">
+                Enviar Consulta
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>
